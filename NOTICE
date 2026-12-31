@@ -1,0 +1,35 @@
+AntDisk — Copyright & GPL-3.0 Compliance Notice
+===============================================
+
+AntDisk is free software licensed under the GNU General Public License v3.0
+(GPL-3.0-only). See the full license text in the `LICENSE` file.
+
+Upstream Attribution
+--------------------
+AntDisk is a derivative work based on MangoDisk:
+- Upstream project: MangoDisk (https://github.com/harry0703/MangoDisk)
+- Original author: harry0703
+- Original license: GNU General Public License v3.0 (GPL-3.0-only)
+
+Summary of Modifications (GPL-3.0 Section 5(a))
+-----------------------------------------------
+Modified by phuonglam505 in 2026:
+1. Added full Vietnamese (vi-VN) localization across all UI screens, cleanup
+   rules, diagnostics, and native menus, and prioritized Vietnamese and English
+   at the top of the language selector.
+2. Rebranded the application identity, logo, icons, and documentation to
+   AntDisk (website: https://phuonglam505.github.io/antdisk, repository:
+   https://github.com/phuonglam505/antdisk).
+3. Configured application auto-updates to check and download signed releases
+   from GitHub Releases (https://github.com/phuonglam505/antdisk/releases)
+   with redirect support for GitHub release assets.
+
+Warranty & License Terms (GPL-3.0 Section 5(b)–(c))
+---------------------------------------------------
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License v3.0 in `LICENSE` for
+more details.
+
+All third-party library and icon licenses remain intact and are listed in the
+in-app Third-Party Licenses dialog and `public/licenses/`.
